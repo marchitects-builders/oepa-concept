@@ -356,6 +356,12 @@ a:hover {
   color: var(--color-primary);
 }
 
+@media (max-width: 480px) {
+  .btn-cta-header {
+    display: none;
+  }
+}
+
 .theme-toggle {
   width: 40px;
   height: 40px;
